@@ -1,0 +1,7 @@
+{
+  "windsor-web-analytics": {
+    "type": "http",
+    "url": "https://mcp.windsor.ai/web_analytics/",
+    "description": "Windsor.ai for Web Analytics: GA4, Search Console, Google Business Profile, SEO tool and product analytics data"
+  }
+}
